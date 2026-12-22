@@ -16,6 +16,15 @@ I'm **Thorn Sarey Rothana**. My projects span mobile apps, web dashboards and em
 <p align="center"><img src="https://skillicons.dev/icons?i=flutter,dart,ts,laravel,php,postgres,c,arduino,git,github&theme=dark&perline=10" alt="Flutter, Dart, TypeScript, Laravel, PHP, PostgreSQL, C, Arduino, Git and GitHub" /></p>
 <p align="center"><sub>Mobile &bull; Web &amp; API &bull; Embedded &bull; Version control</sub></p>
 
+## Engineering focus
+
+| Area | Tools & focus |
+| --- | --- |
+| Mobile | Flutter and Dart for habit-tracking experiences |
+| Backend | Laravel API and PostgreSQL for application data |
+| Web | TypeScript dashboards for the Habit+ project |
+| Embedded | Exploring firmware and IoT with C and Arduino |
+
 ## Selected work
 
 <table>
@@ -27,9 +36,3 @@ I'm **Thorn Sarey Rothana**. My projects span mobile apps, web dashboards and em
 
 <table><tr><td width="50%" valign="top"><strong>Credly</strong><br />Earned badges and credentials.<br /><br /><a href="https://www.credly.com/users/thorn-sarey-rothana/badges">View badges →</a></td><td width="50%" valign="top"><strong>TryHackMe</strong><br />Cybersecurity practice and progress.<br /><br /><a href="https://tryhackme.com/p/sareyrothanathorn123">View profile →</a></td></tr></table>
 
-## GitHub activity
-
-<p align="center"><img align=top width="49%" src="https://github-stats-extended.vercel.app/api?username=ThornSareyRothana&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=CBD5E1&icon_color=38BDF8&ring_color=38BDF8&border_radius=12" alt="GitHub statistics" /> <img align=top width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ThornSareyRothana&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=CBD5E1&border_radius=12" alt="Languages used in public repositories" /></p>
-<p align="center"><img src="https://streak-stats.demolab.com/?user=ThornSareyRothana&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&border_radius=12" alt="GitHub contribution streak" /></p>
-
-<details><summary>View GitHub trophies</summary><p align="center"><img src="https://trophy.ryglcloud.net/?username=ThornSareyRothana&theme=tokyonight&column=4&margin-w=10&margin-h=10&no-frame=true" alt="GitHub profile trophies" /></p></details>
