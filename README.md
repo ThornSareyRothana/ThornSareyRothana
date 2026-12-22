@@ -25,14 +25,25 @@ I'm **Thorn Sarey Rothana**. My projects span mobile apps, web dashboards and em
 | Web | TypeScript dashboards for the Habit+ project |
 | Embedded | Exploring firmware and IoT with C and Arduino |
 
+## Featured architecture
+
+<p align="center"><strong>Habit+</strong><br /><sub>A mobile client, an API and application data</sub></p>
+<p align="center"><img src="https://img.shields.io/badge/Flutter%20client-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter client" /> &nbsp; &rarr; &nbsp; <img src="https://img.shields.io/badge/Laravel%20API-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel API" /> &nbsp; &rarr; &nbsp; <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></p>
+
 ## Selected work
 
-<table>
+<table width="100%">
 <tr><td width="50%" valign="top"><strong>Habit+</strong><br /><br />A Flutter habit-tracking app connected to a Laravel API.<br /><br /><code>Flutter</code> <code>Dart</code> <code>API</code><br /><br /><a href="https://github.com/ThornSareyRothana/habit-plus-mobile">Explore repository →</a></td><td width="50%" valign="top"><strong>Habit Dashboard</strong><br /><br />An admin dashboard for the Habit project.<br /><br /><code>TypeScript</code> <code>Web</code><br /><br /><a href="https://github.com/ThornSareyRothana/Habit_Admin_Dashboard">Explore repository →</a></td></tr>
 <tr><td width="50%" valign="top"><strong>Habit Mobile</strong><br /><br />A mobile app in the Habit project collection.<br /><br /><code>TypeScript</code> <code>Mobile</code><br /><br /><a href="https://github.com/ThornSareyRothana/Habit_Mobile_App">Explore repository →</a></td><td width="50%" valign="top"><strong>Habit Flutter</strong><br /><br />The Flutter version of the Habit mobile app.<br /><br /><code>Dart</code> <code>Flutter</code><br /><br /><a href="https://github.com/ThornSareyRothana/Habit_Mobile_Flutter">Explore repository →</a></td></tr>
 </table>
 
 ## Learning & credentials
 
-<table><tr><td width="50%" valign="top"><strong>Credly</strong><br />Earned badges and credentials.<br /><br /><a href="https://www.credly.com/users/thorn-sarey-rothana/badges">View badges →</a></td><td width="50%" valign="top"><strong>TryHackMe</strong><br />Cybersecurity practice and progress.<br /><br /><a href="https://tryhackme.com/p/sareyrothanathorn123">View profile →</a></td></tr></table>
+<table width="100%"><tr><td width="50%" valign="top"><strong>Credly</strong><br />Earned badges and credentials.<br /><br /><a href="https://www.credly.com/users/thorn-sarey-rothana/badges">View badges →</a></td><td width="50%" valign="top"><strong>TryHackMe</strong><br />Cybersecurity practice and progress.<br /><br /><a href="https://tryhackme.com/p/sareyrothanathorn123">View profile →</a></td></tr></table>
 
+## Let's connect
+
+<p align="center"><strong>Interested in practical software and hardware projects?</strong><br />Explore my repositories and connect on GitHub.</p>
+<p align="center"><a href="https://github.com/ThornSareyRothana"><img src="https://img.shields.io/badge/Explore%20my%20work-155E75?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work on GitHub" /></a></p>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:155E75,100:38BDF8&height=120&section=footer" width="100%" alt="" /></p>
